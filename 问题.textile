@@ -1,17 +1,17 @@
-1. 什么是Redis？
+1. 什么是Redis？                   内存高速缓存数据库
 2. Redis相比memcached有哪些优势？
 3、Redis支持哪几种数据类型？
 4、Redis主要消耗什么物理资源？
-5、Redis的全称是什么？
+5、Redis的全称是什么？             Remote Dictionary Server（远程数据服务）
 6、Redis有哪几种数据淘汰策略？
 7、Redis官方为什么不提供Windows版本？
 8、一个字符串类型的值能存储最大容量是多少？
-9、为什么Redis需要把所有数据放到内存中？
+9、为什么Redis需要把所有数据放到内存中？ 
 10、Redis集群方案应该怎么做？都有哪些方案？
 11、Redis集群方案什么情况下会导致整个集群不可用？
 12、MySQL里有2000w数据，redis中只存20w的数据，如何保证redis中的数据都是热点数据？
-  13、Redis有哪些适合的场景？
-  14、Redis支持的Java客户端都有哪些？官方推荐用哪个？
+13、Redis有哪些适合的场景？
+14、Redis支持的Java客户端都有哪些？官方推荐用哪个？
 15、Redis和Redisson有什么关系？
 16、Jedis与Redisson对比有什么优缺点？
 17、Redis如何设置密码及验证密码？
