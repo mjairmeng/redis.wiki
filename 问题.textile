@@ -1,5 +1,5 @@
-1、什么是Redis？
-2、Redis相比memcached有哪些优势？
+1. 什么是Redis？
+2. Redis相比memcached有哪些优势？
 3、Redis支持哪几种数据类型？
 4、Redis主要消耗什么物理资源？
 5、Redis的全称是什么？
